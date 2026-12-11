@@ -1,27 +1,49 @@
-# AWS DevOps Hands-on Projects
 
-## About
-Learning AWS Cloud and DevOps through
-practical projects and real-world scenarios.
+# AWS Cloud & DevOps Hands-on Projects
 
-## Skills
+Welcome to my AWS Cloud and DevOps learning portfolio.
+
+I am building practical projects to develop real-world cloud infrastructure and DevOps skills.
+
+## About Me
+- MCA Student
+- AWS Cloud & DevOps Learner
+- Practising Linux and AWS
+
+## Technologies
+
+### Practised
 - AWS EC2
 - AWS VPC
-- Application Load Balancer
-- Target Groups
-- Auto Scaling
-- Linux
+- Ubuntu Linux
 - Nginx
 - Git and GitHub
 
-## Project 01
-EC2 Ubuntu Nginx Web Server
+### Currently Learning
+- Application Load Balancer
+- Target Groups
+- Auto Scaling
+- CloudWatch
+- Docker
+- Terraform
+- Jenkins
 
-### Services
-- Amazon EC2
-- Ubuntu
-- Nginx
+## Projects
 
-### Result
-Successfully deployed a custom website
-on AWS EC2.
+| Project | Status |
+|---|---|
+| EC2 + Nginx Website | Completed |
+| AWS VPC Networking | Completed |
+| EC2 in Custom VPC | In Progress |
+| ALB + Target Group | Planned |
+| Auto Scaling | Planned |
+
+## Learning Goals
+- Build highly available AWS infrastructure.
+- Automate deployments.
+- Learn Infrastructure as Code.
+- Build CI/CD pipelines.
+- Improve troubleshooting skills.
+
+## GitHub Profile
+[Ganesh Patil](https://github.com/Ganeshpatil09)
